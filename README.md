@@ -370,3 +370,7 @@ Ana Python dosyası çalışırken tarayıcınızı açın ve gerçek zamanlı r
 <br/>
 
 </div>
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
