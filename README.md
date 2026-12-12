@@ -1,3 +1,7 @@
+<!-- TEKNOFEST-REPOSITORY-NAME:START -->
+> **Canonical repository:** `teknofest-hava-savunma-sancar`
+<!-- TEKNOFEST-REPOSITORY-NAME:END -->
+
 <p align="center">
   <a href="https://www.teknofest.org/">
     <img src="https://img.shields.io/badge/TEKNOFEST_PROJECT-ARAT_DYNAMICS-0B3D91?style=for-the-badge" alt="TEKNOFEST Project by Arat Dynamics" />
@@ -20,12 +24,12 @@
 
 ![SANCAR AI Banner](docs/banner.png)
 
-[![Komuta Merkezi](https://img.shields.io/badge/KOMUTA--MERKEZ%C4%B0-Aktif-0052cc?style=for-the-badge&logo=opsgenie&logoColor=white)](https://github.com/bahattinyunus/teknofest_hava_savunma)
-[![Sürüm numarası](https://img.shields.io/badge/VERS%C4%B0YON-10.0_G%C3%96K--VATAN-ffd700?style=for-the-badge&logo=rocket&logoColor=black)](https://github.com/bahattinyunus/teknofest_hava_savunma/releases)
-[![Otonomi Seviyesi](https://img.shields.io/badge/MOD-STRATEJ%C4%B0K_OTONOM%C4%B0-28a745?style=for-the-badge&logo=robot&logoColor=white)](https://github.com/bahattinyunus/teknofest_hava_savunma)
+[![Komuta Merkezi](https://img.shields.io/badge/KOMUTA--MERKEZ%C4%B0-Aktif-0052cc?style=for-the-badge&logo=opsgenie&logoColor=white)](https://github.com/bahattinyunus/teknofest-hava-savunma-sancar)
+[![Sürüm numarası](https://img.shields.io/badge/VERS%C4%B0YON-10.0_G%C3%96K--VATAN-ffd700?style=for-the-badge&logo=rocket&logoColor=black)](https://github.com/bahattinyunus/teknofest-hava-savunma-sancar/releases)
+[![Otonomi Seviyesi](https://img.shields.io/badge/MOD-STRATEJ%C4%B0K_OTONOM%C4%B0-28a745?style=for-the-badge&logo=robot&logoColor=white)](https://github.com/bahattinyunus/teknofest-hava-savunma-sancar)
 [![Python Version](https://img.shields.io/badge/PYTHON-3.10+-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![Lisans](https://img.shields.io/badge/L%C4%B0SANS-MIT-ff5722?style=for-the-badge&logo=git&logoColor=white)](LICENSE)
-[![Build Status](https://img.shields.io/badge/S%C4%B0STEM-STAB%C4%B0L-10b981?style=for-the-badge&logo=github-actions&logoColor=white)](https://github.com/bahattinyunus/teknofest_hava_savunma)
+[![Build Status](https://img.shields.io/badge/S%C4%B0STEM-STAB%C4%B0L-10b981?style=for-the-badge&logo=github-actions&logoColor=white)](https://github.com/bahattinyunus/teknofest-hava-savunma-sancar)
 
 <br>
 
@@ -140,7 +144,7 @@ sequenceDiagram
 Sistem mimarisi, monolitik yapılardan uzak durularak tamamen modüler ve mikro-servis mantığına yakın bir nesne yönelimli yapıda (OOP) tasarlanmıştır. Her bir Python dosyası, modern bir hava savunma bataryasının dijital izdüşümüdür:
 
 ```text
-teknofest_hava_savunma/
+teknofest-hava-savunma-sancar/
 ├── docs/                   # 📚 Doktrinler, Ansiklopediler, Mimari Notlar
 │   ├── TEKNIK_MIMARI.md    # Matematiksel sensör modelleri ve formüller
 │   ├── MATH_MODELS.md      # 🧮 Kalman, SNR ve PN Formülleri (LaTeX)
@@ -325,8 +329,8 @@ Sistemi lokal biriminizde (Localhost) ayağa kaldırmak ve C2 Komuta Merkezini �
 
 Projeyi donanımınıza klonlayın ve klasöre girin:
 ```bash
-git clone https://github.com/bahattinyunus/teknofest_hava_savunma.git
-cd teknofest_hava_savunma
+git clone https://github.com/bahattinyunus/teknofest-hava-savunma-sancar.git
+cd teknofest-hava-savunma-sancar
 ```
 
 ### 2) Mühimmat ve Sensör Uyumlandırılması (Dependencies)
